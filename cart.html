@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - VeloCraft</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bicycle logo-icon"></i>
+                <span class="logo-text">VeloCraft</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Bikes</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-icon" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <a href="cart.html" class="btn-icon cart-btn" aria-label="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">3</span>
+                </a>
+                <a href="login.html" class="btn btn-primary"><i class="fa-solid fa-user"></i> Sign In</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <div class="page-header">
+                <h1><i class="fa-solid fa-cart-shopping"></i> Shopping Cart</h1>
+                <p>Review your items and proceed to checkout</p>
+            </div>
+            <div class="cart-layout">
+                <div class="cart-items">
+                    <!-- Cart Item 1 -->
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <i class="fa-solid fa-bicycle"></i>
+                        </div>
+                        <div class="cart-item-details">
+                            <span class="cart-item-category">Mountain Bike</span>
+                            <h3>Trail Blazer X1</h3>
+                            <p class="cart-item-specs">Size: Large | Color: Midnight Blue</p>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn"><i class="fa-solid fa-minus"></i></button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <div class="cart-item-price">$1,299</div>
+                        <button class="cart-item-remove" aria-label="Remove"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                    <!-- Cart Item 2 -->
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <i class="fa-solid fa-bicycle"></i>
+                        </div>
+                        <div class="cart-item-details">
+                            <span class="cart-item-category">Road Bike</span>
+                            <h3>Speed Demon Pro</h3>
+                            <p class="cart-item-specs">Size: Medium | Color: Racing Red</p>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn"><i class="fa-solid fa-minus"></i></button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <div class="cart-item-price">$2,199</div>
+                        <button class="cart-item-remove" aria-label="Remove"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                    <!-- Cart Item 3 -->
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <i class="fa-solid fa-bicycle"></i>
+                        </div>
+                        <div class="cart-item-details">
+                            <span class="cart-item-category">Electric Bike</span>
+                            <h3>E-Volt Thunder</h3>
+                            <p class="cart-item-specs">Size: Large | Color: Storm Grey</p>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn"><i class="fa-solid fa-minus"></i></button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <div class="cart-item-price">$3,499</div>
+                        <button class="cart-item-remove" aria-label="Remove"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                </div>
+                <!-- Cart Summary -->
+                <div class="cart-summary">
+                    <h3><i class="fa-solid fa-receipt"></i> Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal (3 items)</span>
+                        <span>$6,997</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span class="free-shipping"><i class="fa-solid fa-truck-fast"></i> FREE</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (estimated)</span>
+                        <span>$559.76</span>
+                    </div>
+                    <div class="promo-code">
+                        <input type="text" placeholder="Promo code">
+                        <button class="btn btn-outline"><i class="fa-solid fa-tag"></i> Apply</button>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span>$7,556.76</span>
+                    </div>
+                    <a href="checkout.html" class="btn btn-primary btn-full"><i class="fa-solid fa-lock"></i> Proceed to Checkout</a>
+                    <a href="index.html#products" class="continue-shopping"><i class="fa-solid fa-arrow-left"></i> Continue Shopping</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-simple">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 VeloCraft. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
